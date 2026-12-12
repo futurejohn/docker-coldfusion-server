@@ -3,7 +3,7 @@
 # Use the official Adobe ColdFusion 2023 image as the base
 # TODO: Replace 'latest' with specific version number for production builds
 # currently using Update 12
-FROM adobecoldfusion/coldfusion2023
+FROM adobecoldfusion/coldfusion2023:latest
 
 # Add static metadata labels that don't change frequently
 LABEL description="ColdFusion 2023 Server Docker Image" \
