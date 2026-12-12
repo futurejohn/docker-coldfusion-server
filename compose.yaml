@@ -13,7 +13,7 @@ services:
   coldfusion-addons:
     container_name: coldfusion-addons
     restart: ${RESTART:-no}
-    image: adobecoldfusion/coldfusionaddons:latest
+    image: adobecoldfusion/coldfusionaddons2023:latest
     platform: linux/amd64
     environment:
       acceptEULA: "YES"
